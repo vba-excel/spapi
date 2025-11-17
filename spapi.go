@@ -13,12 +13,14 @@ import (
 // SPService é o nosso "facade" sobre gosip/api.
 type SPService struct {
 	sp *api.SP
+	spClient *gosip.SPClient // <--- NOVO TEMP
 }
 
 // New cria o serviço a partir de um gosip.SPClient autenticado.
 func New(spClient *gosip.SPClient) *SPService {
 	return &SPService{
 		sp: api.NewSP(spClient),
+		spClient: spClient, // <--- NOVO TEMP
 	}
 }
 

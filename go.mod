@@ -1,8 +1,8 @@
 module github.com/vba-excel/spapi
 
-go 1.25.3
+go 1.25
 
-require github.com/koltyakov/gosip v0.0.0-20250809193426-13b579cbf9c5
+require github.com/koltyakov/gosip v0.0.0-20251103153836-f65ddcd368b3
 
 require (
 	github.com/google/uuid v1.6.0 // indirect
